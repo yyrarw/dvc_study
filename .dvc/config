@@ -1,0 +1,5 @@
+[core]
+    remote = kupriianoviud
+['remote "kupriianoviud"']
+    url = s3://kupriianoviud/task_4
+    endpointurl = http://85.239.47.84:9000
